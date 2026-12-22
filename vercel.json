@@ -1,6 +1,33 @@
 {
  "cleanUrls": true,
  "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/en/:path*",
+   "destination": "/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/eclairage-permanent/",
+   "destination": "/fr/eclairage-permanent/",
+   "permanent": true
+  },
+  {
+   "source": "/lumieres-de-noel/",
+   "destination": "/fr/lumieres-de-noel/",
+   "permanent": true
+  },
+  {
+   "source": "/eclairage-paysager/",
+   "destination": "/fr/eclairage-paysager/",
+   "permanent": true
+  },
+  {
+   "source": "/eclairage-commercial/",
+   "destination": "/fr/eclairage-commercial/",
+   "permanent": true
+  }
+ ],
  "headers": [
   {
    "source": "/img/(.*)",
