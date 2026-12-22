@@ -171,19 +171,19 @@ input,select,textarea{font:inherit}
 <span style="color: #B9B4AA">Nous desservons Gatineau, Ottawa et les environs</span>
 </div>
 </div>
-<form style="flex: 1 1 520px; min-width: 0; background: #161B24; border: 1px solid #252C38; border-radius: 18px; border-radius: 20px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 18px">
-<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Nom<input type="text" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
-<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Téléphone<input type="tel" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
-<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Courriel<input type="email" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
-<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Adresse de la propriété<input type="text" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
+<form id="homa-lighting-quote" name="homa-lighting-quote" data-homa-quote action="#" method="post" style="flex: 1 1 520px; min-width: 0; background: #161B24; border: 1px solid #252C38; border-radius: 18px; border-radius: 20px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 18px">
+<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Nom<input name="name" required autocomplete="name" type="text" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
+<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Téléphone<input name="phone" required autocomplete="tel" type="tel" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
+<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Courriel<input name="email" required autocomplete="email" type="email" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
+<label style="display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Adresse de la propriété<input name="address" type="text" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box"></label>
 <fieldset style="grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px; color: #E9E6DF">
 <legend style="font-size: 14px; color: #C9C5BC; margin-bottom: 8px">Je suis intéressé(e) par</legend>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox"> Éclairage permanent</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox"> Lumières de Noël</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" checked> Éclairage paysager</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="services" value="Éclairage permanent"> Éclairage permanent</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="services" value="Lumières de Noël"> Lumières de Noël</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="services" value="Éclairage paysager" checked> Éclairage paysager</label>
 </fieldset>
-<label style="grid-column: 1 / -1; display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Parlez-nous de votre projet<textarea rows="4" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box; resize: vertical"></textarea></label>
-<button type="button" style="grid-column: 1 / -1; background: #E3B25A; color: #14110A; font-weight: 600; font-size: 17px; border: 0; border-radius: 999px; padding: 16px 28px; min-height: 52px; cursor: pointer">Demander ma soumission gratuite</button>
+<label style="grid-column: 1 / -1; display: grid; gap: 6px; font-size: 14px; color: #C9C5BC">Parlez-nous de votre projet<textarea name="message" rows="4" style="background: #0F131A; border: 1px solid #343C4A; border-radius: 10px; padding: 12px 14px; color: #F4F1EA; min-height: 44px; box-sizing: border-box; resize: vertical"></textarea></label>
+<button type="submit" style="grid-column: 1 / -1; background: #E3B25A; color: #14110A; font-weight: 600; font-size: 17px; border: 0; border-radius: 999px; padding: 16px 28px; min-height: 52px; cursor: pointer">Demander ma soumission gratuite</button>
 </form>
 </div>
 </section>
@@ -211,6 +211,12 @@ var w=document.createElement('div');w.style.cssText='position:relative;aspect-ra
 var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';
 f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
 f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';w.appendChild(f);b.replaceWith(w);f.focus();});
+</script>
+<script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_8408f4254a304580a0ea553d4105943f"></script>
+<script>
+document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('form[data-homa-quote]'))return;e.preventDefault();
+var fr=document.documentElement.lang.indexOf('fr')===0;var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;}
+setTimeout(function(){f.innerHTML='<div role="status" style="grid-column:1/-1;padding:24px 8px;text-align:center;color:#F4F1EA"><p style="font-size:22px;font-weight:600;margin:0 0 8px">'+(fr?'Merci! Votre demande est envoyée.':'Thank you! Your request is on its way.')+'</p><p style="margin:0;color:#C9C5BC">'+(fr?'Notre équipe vous contactera sous peu. Pressé? Appelez-nous au ':'Our team will be in touch shortly. In a hurry? Call us at ')+'<a href="tel:+18199189303" style="color:#E3B25A">819-918-9303</a>.</p></div>';},400);});
 </script>
 </body>
 </html>
